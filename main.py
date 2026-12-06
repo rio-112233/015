@@ -2,10 +2,10 @@
 import os
 
 ONE_LINER = (
-    "print('\\n'.join(f'{w:>8} {\"█\"*c}' for w, c in "
-    "__import__('collections').Counter((__import__('sys').stdin.read() or 'to be or "
+    "print('\\n'.join(f'{w:>8} {\"█\"*max(1,round(30*c/max(x for _,x in d)))}' for d in "
+    "[__import__('collections').Counter((__import__('sys').stdin.read().lower() or 'to be or "
     "not to be that is the question whether tis nobler in the mind to suffer the "
-    "slings and arrows of outrageous fortune').split()).most_common(10)))"
+    "slings and arrows of outrageous fortune').split()).most_common(10)] for w, c in d))"
 )
 
 if __name__ == "__main__":
