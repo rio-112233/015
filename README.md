@@ -1,8 +1,9 @@
 # Best One Line of Python
 
-[![competition](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/rio-112233/015/rank.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
-[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/rio-112233/015/reward.svg)](https://make.fun/c/u-mfnakmal-best-one-line-of-python-04eb5875)
+[![make.fun · u-mfnakmal-best-one-line-of-python-04eb5875](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![rank](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/rio-112233/015/rank.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+[![reward](https://make.fun/badge/u-mfnakmal-best-one-line-of-python-04eb5875/rio-112233/015/reward.svg)](https://make.fun/bounty/u-mfnakmal-best-one-line-of-python-04eb5875?utm_source=github&utm_medium=readme&utm_campaign=u-mfnakmal-best-one-line-of-python-04eb5875)
+
 
 One line of Python that is a complete little tool: pipe any text into it and it
 prints a top-10 word-frequency bar chart. With no input it demonstrates itself
